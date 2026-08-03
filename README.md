@@ -18,4 +18,5 @@ En este caso nuestros datos corren un mayor riesgo, ya que estamos intercambiand
 
 
 ¿Acaso no existe una manera de navegar estos sitios en publico y tener un poco mas de seguridad? Si, la hay. Para poder obtener un alto nivel de cifrado en una red que básicamente no cifra ningún dato debemos utilizar una VPN, o Virtual Private Network. Las VPN funcionan como un túnel seguro, el cual protege todos nuestros datos cifrándolos en el periodo de intercambio entre el usuario y el proveedor de internet. De esta forma, podemos mantener nuestro anonimato sin el miedo de "regalar" nuestra información sensible, obteniendo de manera efectiva un mayor nivel de privacidad.
- 
+
+A pesar de todo esto, debemos hacer hincapié a las 3 reglas de oro sumamente importantes al utilizar una red publica. En primera instancia no debemos ingresar ningún tipo de información sensible, sin importar su indole. Nunca se sabe cuando puede correr riesgo. En segunda instancia debemos utilizar una VPN, esto nos va a permitir tener un mayor nivel de seguridad y encriptación a la hora de realizar procesos en las redes publicas. Por ultimo, hay que asegurarse de siempre entrar en redes HTTPS a la hora de estar en una red publica, ya que eso nos garantiza que nuestros datos están encriptados, incluso si usamos una VPN.
