@@ -14,3 +14,4 @@ Al ingresar a la pagina web suministrada y utilizar las herramientas de desarrol
 * Con esto anterior, sabemos que nuestro host es "majesticfuninnersunrise.neverssl.com".
 
 Hay que tener en cuenta algo importante, este dominio no se encuentra encriptado (Ósea bajo un HTTPS). Esto por si solo no debería ser peligroso, si nos referimos a utilizar esta pagina en una red privada. En esta situación vamos a suponer que la red que estamos utilizando es una red publica, ósea una red de algún restaurante, cafetería, gimnasio, etc.
+En este caso nuestros datos corren un mayor riesgo, ya que estamos intercambiando datos entre nuestro dispositivo y el servidor de forma desencriptada. Esto no es algo bueno, ya que un actor malicioso que sepa utilizar las herramientas correctas, en este caso Wireshark, puede fácilmente filtrar nuestros datos personales y utilizarlos en su favor, efectivamente robando dichos datos.
