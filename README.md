@@ -4,9 +4,13 @@ Nombre: Benjamin Isla
 
 En el siguiente repositorio se busca demostrar las habilidades para poder analizar una red de trafico, documentando los riesgos de una red publica y proponer posibles soluciones.
 
-Analisis de la pagina; http://neverssl.com:
+Análisis de la pagina; http://neverssl.com:
 
 Al ingresar a la pagina web suministrada y utilizar las herramientas de desarrollador podemos conseguir los siguientes datos:
+<img width="1873" height="1037" alt="DATOS" src="https://github.com/user-attachments/assets/0b4ce778-886d-4108-af2f-0fd1c617b3e3" />
+
 * El protocolo utilizado por el dominio es HTTP
 * La URL solicitada es "http://majesticfuninnersunrise.neverssl.com/online/".
 * Con esto anterior, sabemos que nuestro host es "majesticfuninnersunrise.neverssl.com".
+
+Hay que tener en cuenta algo importante, este dominio no se encuentra encriptado (Ósea bajo un HTTPS). Esto por si solo no debería ser peligroso, si nos referimos a utilizar esta pagina en una red privada. En esta situación vamos a suponer que la red que estamos utilizando es una red publica, ósea una red de algún restaurante, cafetería, gimnasio, etc.
