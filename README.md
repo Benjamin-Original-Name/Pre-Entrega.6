@@ -15,3 +15,7 @@ Al ingresar a la pagina web suministrada y utilizar las herramientas de desarrol
 
 Hay que tener en cuenta algo importante, este dominio no se encuentra encriptado (Ósea bajo un HTTPS). Esto por si solo no debería ser peligroso, si nos referimos a utilizar esta pagina en una red privada. En esta situación vamos a suponer que la red que estamos utilizando es una red publica, ósea una red de algún restaurante, cafetería, gimnasio, etc.
 En este caso nuestros datos corren un mayor riesgo, ya que estamos intercambiando datos entre nuestro dispositivo y el servidor de forma desencriptada. Esto no es algo bueno, ya que un actor malicioso que sepa utilizar las herramientas correctas, en este caso Wireshark, puede fácilmente filtrar nuestros datos personales y utilizarlos en su favor, efectivamente robando dichos datos.
+
+
+¿Acaso no existe una manera de navegar estos sitios en publico y tener un poco mas de seguridad? Si, la hay. Para poder obtener un alto nivel de cifrado en una red que básicamente no cifra ningún dato debemos utilizar una VPN, o Virtual Private Network. Las VPN funcionan como un túnel seguro, el cual protege todos nuestros datos cifrándolos en el periodo de intercambio entre el usuario y el proveedor de internet. De esta forma, podemos mantener nuestro anonimato sin el miedo de "regalar" nuestra información sensible, obteniendo de manera efectiva un mayor nivel de privacidad.
+ 
